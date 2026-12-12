@@ -55,7 +55,7 @@ public class DataEditor extends JDialog {
      * @param parent         the parent
      * @param dataField      the data to edit
      * @param dataBits       the bit count of the values to edit
-     * @param addrBits       the bit count of the adresses
+     * @param addrBits       the bit count of the addresses
      * @param modelIsRunning true if model is running
      * @param modelSync      used to access the running model
      * @param dataFormat     the integer format to be used
